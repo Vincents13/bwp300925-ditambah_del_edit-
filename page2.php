@@ -1,0 +1,1 @@
+ini teks page 2
